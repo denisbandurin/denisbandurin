@@ -80,6 +80,11 @@ https://github.com/user-attachments/assets/e45ad4c3-bac4-4311-a34c-b8715f033ca6
 | **[Renting Application](https://github.com/denisbandurin/renting)** | Web service for renting out and finding equipment |
 | **[Personal website](https://github.com/denisbandurin/denisbandurin.github.io)** | Source of my portfolio site |
 
+## ⚡ Latest activity
+
+<!-- activity:start -->
+<!-- activity:end -->
+
 ## 🗺️ Journey
 
 | Period | Role | Company |
