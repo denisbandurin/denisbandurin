@@ -1,91 +1,74 @@
-# 👋 Hi there, I'm Denis Bandurin
+# 👋 Hi, I'm Denis Bandurin
 
-## 🎯 What I'm Looking For
+**DevOps Engineer · Germany**
 
-I'm a **32-year-old software engineer** seeking a **DevOps position** where I can leverage my expertise in Cloud, Kubernetes, and Docker, combined with my backend (and some frontend) development experience.
+I have worked in IT since 2015 and build AWS infrastructure, Kubernetes platforms and automated CI/CD pipelines. My background in system administration, QA at Oracle and backend development (Java, Python, Bash) helps me see the whole path from code to production.
 
-## 🛠️ Current Focus
+🟢 **Open to DevOps & Platform roles**
 
-- 🔭 Deepening my knowledge of **Python, CSS, and Kubernetes**
-- 🌟 Working toward **AWS Cloud Development Certification** – [Course Progress](https://github.com/EPAM-JS-Competency-center/cloud-development-course-initial/tree/main/1_cloud_introduction)
-- 👯 Open to collaborating on my GitHub repositories
+🌍 [Website](https://banigoden.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/denis--bandurin/) · ✈️ [Telegram](https://t.me/Bandurin_Denis) · 📧 [banigoden@gmail.com](mailto:banigoden@gmail.com)
 
-## 💬 Technical Expertise
+## 🧰 What I do
 
-**Ask me about:** Java, Spring Boot, HTML, MySQL, MongoDB, Docker
+- **Cloud & IaC** – AWS environments as code with Terraform: EC2, VPC, S3, RDS, IAM, Route 53
+- **Containers & CI/CD** – Docker, Kubernetes and Helm; pipelines in Jenkins, GitHub Actions and GitLab CI
+- **Systems & QA** – Linux administration, Python and Bash automation, monitoring with Prometheus and Grafana
 
-**Currently learning:** Python, CSS, Kubernetes
+## 🛠️ Tech stack
 
-**Good understanding of:** Docker commands and architecture
+| Area | Tools |
+|------|-------|
+| **Cloud & IaC** | AWS, Terraform |
+| **Containers & CI/CD** | Docker, Kubernetes, Helm, Jenkins, GitHub Actions, GitLab CI |
+| **Backend & Data** | Java, Spring Boot, Python, Bash, PostgreSQL, MySQL, MongoDB |
+| **Ops & QA** | Linux, Prometheus, Grafana, Git, Jira, JUnit, Selenium |
 
-## 📊 Practice & Problem Solving
+## 💼 Experience
 
-- [LeetCode](https://leetcode.com/) – Algorithm challenges
-- [InterviewBit](https://www.interviewbit.com/courses/programming) – Structured coding problems by category
+| Period | Role | Company |
+|--------|------|---------|
+| 2023 – Present | **Freelance DevOps Engineer** | Self-employed, remote |
+| Jul 2021 – Sep 2022 | **QA Engineer** | Oracle |
+| Jun 2017 – Jun 2021 | **System Administrator** | Kelly Services (on-site at JTI, Magna, Tikkurila, Heineken, Konecranes) |
+| Jun 2016 – Jun 2017 | **System Administrator** | Trade Company List |
+| Sep 2015 – Mar 2016 | **System Administrator** | Workshop of Health |
 
-## 🌐 Connect With Me
+## 🚀 Selected projects
 
-- 📧 **Email:** [banigoden@gmail.com](mailto:banigoden@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/denis--bandurin](https://linkedin.com/in/denis--bandurin)
-- 🌍 **Website:** [banigoden.github.io](https://banigoden.github.io/)
-- 🚀 **Alternative Portfolio:** [denisbandurin.vercel.app](https://denisbandurin.vercel.app/)
+- **[Production-Ready EKS Clusters](https://github.com/banigoden/Production-Ready-EKS-Clusters)** – EKS clusters configured with Terraform and GitHub Actions
+- **[Python Web + GitHub Actions](https://github.com/banigoden/Python_Web_GitHub_Actions)** – Python web app with a GitHub Actions pipeline
+- **[Renting Application](https://github.com/banigoden/renting)** – web service for renting out and finding equipment
+- **[banigoden.github.io](https://github.com/banigoden/banigoden.github.io)** – source of my personal website
 
-## 📚 Curated Learning Resources
+## 🎓 Education & courses
 
-### 🐳 DevOps & Cloud
-| Technology | Resources |
-|------------|-----------|
-| **Kubernetes** | [Official Docs](https://kubernetes.io/docs/home/) \| [FreeCodeCamp Course](https://www.youtube.com/watch?v=jpno8FSqpc8) \| [K8s Tutorial](https://www.youtube.com/watch?v=d6WC5n9G_sM) |
-| **Docker** | [Official Docs](https://docs.docker.com) \| [FreeCodeCamp Course](https://www.youtube.com/watch?v=fqMOX6JJhGo) \| [Practice Labs](https://kodekloud.com/lessons/hands-on-labs/) |
-| **AWS Cloud** | [FreeCodeCamp Course](https://www.youtube.com/watch?v=SOTamWNgDKc) |
+- **Specialist degree, Information Security** – Volgograd State University, 2010–2015
+- **Ultimate AWS Certified Developer Associate (DVA-C02)** – Udemy course, Jul 2023
+- **Docker for the Absolute Beginner** – KodeKloud, Jun 2023
+- **Agile Software Development** – LinkedIn Learning, Oct 2022
+- **Java Enterprise Developer Internship** – TopJava, May 2021
+- **Object-Oriented Programming with Java, Parts I & II** – University of Helsinki, 2017 and 2019
 
-### 💻 Development
-| Technology | Resources |
-|------------|-----------|
-| **Python** | [LearnPython.com](https://learnpython.com) \| [MOOC.fi Course](https://java-programming.mooc.fi/) |
-| **JavaScript** | [JavaScript.info](https://javascript.info) |
-| **React** | [React Docs](https://react.dev/learn) |
-| **HTML** | [HTML.com](https://html.com) |
-| **CSS** | [CSS-Tricks](https://css-tricks.com) |
-| **Tailwind CSS** | [Official Site](https://tailwindcss.com) |
+## ⚡ Beyond work
 
-### 🗄️ Databases & Backend
-| Technology | Resources |
-|------------|-----------|
-| **MongoDB** | [Learn MongoDB](https://learn.mongodb.com) \| [Docs](https://docs.mongodb.com) |
-| **MySQL** | [SQL Bolt](https://sqlbolt.com/lesson/introduction) |
-| **Gradle (Java)** | [Sample Project](https://docs.gradle.org/current/samples/sample_building_java_applications.html) |
-| **SDKMAN!** | [Official Site](https://sdkman.io/) – Manage multiple SDK versions on Unix |
+⛵ Sailing, yachting and squash. My dream is to combine entrepreneurship with a world sailing cruise.
 
-### 🧪 Testing & Tools
-| Technology | Resources |
-|------------|-----------|
-| **Selenium** | [Guru99 Tutorial](https://www.guru99.com/selenium-tutorial.html) \| [YouTube Playlist](https://www.youtube.com/playlist?list=PLhW3qG5bs-L8oRay6qeS70vJYZ3SBQnFa) |
-| **JUnit** | [User Guide](https://junit.org/junit5/docs/current/user-guide/) |
+<details>
+<summary><b>📚 Learning resources I recommend</b></summary>
 
-### 🔧 Utilities
-| Tool | Resource |
-|------|----------|
-| **JSON to Java** | [Transform Tools](https://transform.tools/json-to-java) |
-| **Algorithm Visualization** | [Algorithm Visualizer](https://algorithm-visualizer.org) |
+<br>
 
-### 📋 Methodology
 | Topic | Resources |
 |-------|-----------|
-| **Scrum** | [Overview](https://www.tutorialspoint.com/scrum/scrum_overview.htm) \| [Quiz](https://www.classmarker.com/online-test/start/results/?quiz=3qg5fac7589c0416) |
-| **Web3** | [LearnWeb3.io](https://learnweb3.io) |
-| **REST APIs** | [RapidAPI](https://rapidapi.com/learn) |
+| **Kubernetes** | [Official Docs](https://kubernetes.io/docs/home/) · [FreeCodeCamp Course](https://www.youtube.com/watch?v=jpno8FSqpc8) · [K8s Tutorial](https://www.youtube.com/watch?v=d6WC5n9G_sM) |
+| **Docker** | [Official Docs](https://docs.docker.com) · [FreeCodeCamp Course](https://www.youtube.com/watch?v=fqMOX6JJhGo) · [Practice Labs](https://kodekloud.com/lessons/hands-on-labs/) |
+| **AWS** | [FreeCodeCamp Course](https://www.youtube.com/watch?v=SOTamWNgDKc) |
+| **Python** | [LearnPython.com](https://learnpython.com) |
+| **Java** | [MOOC.fi Course](https://java-programming.mooc.fi/) · [Gradle Sample](https://docs.gradle.org/current/samples/sample_building_java_applications.html) · [SDKMAN!](https://sdkman.io/) · [JSON to Java](https://transform.tools/json-to-java) |
+| **Frontend** | [JavaScript.info](https://javascript.info) · [React](https://react.dev/learn) · [HTML.com](https://html.com) · [CSS-Tricks](https://css-tricks.com) · [Tailwind CSS](https://tailwindcss.com) |
+| **Databases** | [Learn MongoDB](https://learn.mongodb.com) · [MongoDB Docs](https://docs.mongodb.com) · [SQL Bolt](https://sqlbolt.com/lesson/introduction) |
+| **Testing** | [Selenium Tutorial](https://www.guru99.com/selenium-tutorial.html) · [Selenium Playlist](https://www.youtube.com/playlist?list=PLhW3qG5bs-L8oRay6qeS70vJYZ3SBQnFa) · [JUnit Guide](https://junit.org/junit5/docs/current/user-guide/) |
+| **Algorithms** | [LeetCode](https://leetcode.com/) · [InterviewBit](https://www.interviewbit.com/courses/programming) · [Algorithm Visualizer](https://algorithm-visualizer.org) |
+| **Other** | [Scrum Overview](https://www.tutorialspoint.com/scrum/scrum_overview.htm) · [LearnWeb3](https://learnweb3.io) · [REST APIs](https://rapidapi.com/learn) |
 
-## 🚀 Featured Project
-
-**[Renting Application](https://github.com/banigoden/renting)** – Continuously improving and adding features
-
-## ⚡ Fun Facts
-
-- 😄 **Pronouns:** Denchik
-- ⛵ **Passionate about:** Sailing Yachting and Squash
-- 🌍 **Dream:** To combine entrepreneurship with a world sailing cruise
-
----
-
-*Last updated: May 2026*
+</details>
