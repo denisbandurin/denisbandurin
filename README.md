@@ -1,29 +1,76 @@
-# 👋 Hi, I'm Denis Bandurin
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Denis Bandurin – DevOps Engineer and founder of Bandud. Anime-style harbour at sunset">
+</p>
 
-**DevOps Engineer · Germany**
+<p align="center">
+<a href="https://banigoden.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-4a2796?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/denis--bandurin/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-e5343f?style=for-the-badge"></a>
+<a href="https://t.me/Bandurin_Denis"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-168a7a?style=for-the-badge&logo=telegram&logoColor=white"></a>
+<a href="mailto:banigoden@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ffc21f?style=for-the-badge&logo=gmail&logoColor=140f3d"></a>
+</p>
 
-I have worked in IT since 2015 and build AWS infrastructure, Kubernetes platforms and automated CI/CD pipelines. My background in system administration, QA at Oracle and backend development (Java, Python, Bash) helps me see the whole path from code to production.
+I'm a **DevOps engineer in Germany**. By day I build AWS infrastructure, Kubernetes platforms and CI/CD pipelines. I also run my own online shop, **Bandud**. I have worked in IT since 2015: system administration, QA at Oracle, backend development and now cloud.
 
 🟢 **Open to DevOps & Platform roles**
 
-🌍 [Website](https://banigoden.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/denis--bandurin/) · ✈️ [Telegram](https://t.me/Bandurin_Denis) · 📧 [banigoden@gmail.com](mailto:banigoden@gmail.com)
+## ⚔️ What I do
 
-## 🧰 What I do
+| ☁️ Cloud & IaC | 📦 Containers & CI/CD | 🐧 Systems & QA |
+|:--|:--|:--|
+| AWS environments as code with Terraform: EC2, VPC, S3, RDS, IAM, Route 53 | Docker, Kubernetes and Helm; pipelines in Jenkins, GitHub Actions and GitLab CI | Linux administration, Python and Bash automation, monitoring with Prometheus and Grafana |
 
-- **Cloud & IaC** – AWS environments as code with Terraform: EC2, VPC, S3, RDS, IAM, Route 53
-- **Containers & CI/CD** – Docker, Kubernetes and Helm; pipelines in Jenkins, GitHub Actions and GitLab CI
-- **Systems & QA** – Linux administration, Python and Bash automation, monitoring with Prometheus and Grafana
+## 🛍️ My business: Bandud
 
-## 🛠️ Tech stack
+<p align="center">
+  <a href="https://www.bandud.com/"><img src="https://github.com/user-attachments/assets/41446b1d-7319-4f98-a998-366587d1b22d" width="100%" alt="Bandud logo in colourful 3D letters"></a>
+</p>
 
-| Area | Tools |
-|------|-------|
-| **Cloud & IaC** | AWS, Terraform |
-| **Containers & CI/CD** | Docker, Kubernetes, Helm, Jenkins, GitHub Actions, GitLab CI |
-| **Backend & Data** | Java, Spring Boot, Python, Bash, PostgreSQL, MySQL, MongoDB |
-| **Ops & QA** | Linux, Prometheus, Grafana, Git, Jira, JUnit, Selenium |
+**Bandud** is my online shop, based in Aalen, Germany. I founded it and run it myself, from the products to the technology behind the site.
 
-## 💼 Experience
+🚧 The shop is being updated and will be back soon with a new product category: **[bandud.com](https://www.bandud.com/)**
+
+https://github.com/user-attachments/assets/e45ad4c3-bac4-4311-a34c-b8715f033ca6
+
+## 🧰 Tech stack
+
+<p>
+<img alt="AWS" src="https://img.shields.io/badge/AWS-4a2796?style=for-the-badge">
+<img alt="Terraform" src="https://img.shields.io/badge/Terraform-4a2796?style=for-the-badge&logo=terraform&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-4a2796?style=for-the-badge&logo=docker&logoColor=white">
+<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-4a2796?style=for-the-badge&logo=kubernetes&logoColor=white">
+<img alt="Helm" src="https://img.shields.io/badge/Helm-4a2796?style=for-the-badge&logo=helm&logoColor=white">
+<br>
+<img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-d12f3c?style=for-the-badge&logo=jenkins&logoColor=white">
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-d12f3c?style=for-the-badge&logo=githubactions&logoColor=white">
+<img alt="GitLab CI" src="https://img.shields.io/badge/GitLab%20CI-d12f3c?style=for-the-badge&logo=gitlab&logoColor=white">
+<img alt="Git" src="https://img.shields.io/badge/Git-d12f3c?style=for-the-badge&logo=git&logoColor=white">
+<img alt="Jira" src="https://img.shields.io/badge/Jira-d12f3c?style=for-the-badge&logo=jira&logoColor=white">
+<br>
+<img alt="Java" src="https://img.shields.io/badge/Java-168a7a?style=for-the-badge">
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-168a7a?style=for-the-badge&logo=springboot&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-168a7a?style=for-the-badge&logo=python&logoColor=white">
+<img alt="Bash" src="https://img.shields.io/badge/Bash-168a7a?style=for-the-badge&logo=gnubash&logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-168a7a?style=for-the-badge&logo=postgresql&logoColor=white">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-168a7a?style=for-the-badge&logo=mysql&logoColor=white">
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-168a7a?style=for-the-badge&logo=mongodb&logoColor=white">
+<br>
+<img alt="Linux" src="https://img.shields.io/badge/Linux-ffc21f?style=for-the-badge&logo=linux&logoColor=140f3d">
+<img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-ffc21f?style=for-the-badge&logo=prometheus&logoColor=140f3d">
+<img alt="Grafana" src="https://img.shields.io/badge/Grafana-ffc21f?style=for-the-badge&logo=grafana&logoColor=140f3d">
+<img alt="JUnit" src="https://img.shields.io/badge/JUnit-ffc21f?style=for-the-badge&logo=junit5&logoColor=140f3d">
+<img alt="Selenium" src="https://img.shields.io/badge/Selenium-ffc21f?style=for-the-badge&logo=selenium&logoColor=140f3d">
+</p>
+
+## 🚀 Selected projects
+
+| Project | What it is |
+|:--|:--|
+| **[Production-Ready EKS Clusters](https://github.com/banigoden/Production-Ready-EKS-Clusters)** | EKS clusters configured with Terraform and GitHub Actions |
+| **[Python Web + GitHub Actions](https://github.com/banigoden/Python_Web_GitHub_Actions)** | Python web app with a GitHub Actions pipeline |
+| **[Renting Application](https://github.com/banigoden/renting)** | Web service for renting out and finding equipment |
+| **[Personal website](https://github.com/banigoden/banigoden.github.io)** | Source of my portfolio site |
+
+## 🗺️ Journey
 
 | Period | Role | Company |
 |--------|------|---------|
@@ -33,14 +80,10 @@ I have worked in IT since 2015 and build AWS infrastructure, Kubernetes platform
 | Jun 2016 – Jun 2017 | **System Administrator** | Trade Company List |
 | Sep 2015 – Mar 2016 | **System Administrator** | Workshop of Health |
 
-## 🚀 Selected projects
+<details>
+<summary><b>🎓 Education & courses</b></summary>
 
-- **[Production-Ready EKS Clusters](https://github.com/banigoden/Production-Ready-EKS-Clusters)** – EKS clusters configured with Terraform and GitHub Actions
-- **[Python Web + GitHub Actions](https://github.com/banigoden/Python_Web_GitHub_Actions)** – Python web app with a GitHub Actions pipeline
-- **[Renting Application](https://github.com/banigoden/renting)** – web service for renting out and finding equipment
-- **[banigoden.github.io](https://github.com/banigoden/banigoden.github.io)** – source of my personal website
-
-## 🎓 Education & courses
+<br>
 
 - **Specialist degree, Information Security** – Volgograd State University, 2010–2015
 - **Ultimate AWS Certified Developer Associate (DVA-C02)** – Udemy course, Jul 2023
@@ -49,9 +92,7 @@ I have worked in IT since 2015 and build AWS infrastructure, Kubernetes platform
 - **Java Enterprise Developer Internship** – TopJava, May 2021
 - **Object-Oriented Programming with Java, Parts I & II** – University of Helsinki, 2017 and 2019
 
-## ⚡ Beyond work
-
-⛵ Sailing, yachting and squash. My dream is to combine entrepreneurship with a world sailing cruise.
+</details>
 
 <details>
 <summary><b>📚 Learning resources I recommend</b></summary>
@@ -72,3 +113,7 @@ I have worked in IT since 2015 and build AWS infrastructure, Kubernetes platform
 | **Other** | [Scrum Overview](https://www.tutorialspoint.com/scrum/scrum_overview.htm) · [LearnWeb3](https://learnweb3.io) · [REST APIs](https://rapidapi.com/learn) |
 
 </details>
+
+## ⛵ Beyond work
+
+Sailing, yachting and squash. My dream is to combine entrepreneurship with a world sailing cruise.
