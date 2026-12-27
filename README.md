@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="https://banigoden.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-4a2796?style=for-the-badge"></a>
+<a href="https://denisbandurin.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-4a2796?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/denis--bandurin/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-e5343f?style=for-the-badge"></a>
 <a href="https://t.me/Bandurin_Denis"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-168a7a?style=for-the-badge&logo=telegram&logoColor=white"></a>
 <a href="mailto:banigoden@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ffc21f?style=for-the-badge&logo=gmail&logoColor=140f3d"></a>
@@ -65,10 +65,10 @@ https://github.com/user-attachments/assets/e45ad4c3-bac4-4311-a34c-b8715f033ca6
 
 | Project | What it is |
 |:--|:--|
-| **[Production-Ready EKS Clusters](https://github.com/banigoden/Production-Ready-EKS-Clusters)** | EKS clusters configured with Terraform and GitHub Actions |
-| **[Python Web + GitHub Actions](https://github.com/banigoden/Python_Web_GitHub_Actions)** | Python web app with a GitHub Actions pipeline |
-| **[Renting Application](https://github.com/banigoden/renting)** | Web service for renting out and finding equipment |
-| **[Personal website](https://github.com/banigoden/banigoden.github.io)** | Source of my portfolio site |
+| **[Production-Ready EKS Clusters](https://github.com/denisbandurin/Production-Ready-EKS-Clusters)** | EKS clusters configured with Terraform and GitHub Actions |
+| **[Python Web + GitHub Actions](https://github.com/denisbandurin/Python_Web_GitHub_Actions)** | Python web app with a GitHub Actions pipeline |
+| **[Renting Application](https://github.com/denisbandurin/renting)** | Web service for renting out and finding equipment |
+| **[Personal website](https://github.com/denisbandurin/denisbandurin.github.io)** | Source of my portfolio site |
 
 ## 🗺️ Journey
 
