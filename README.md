@@ -9,15 +9,27 @@
 <a href="mailto:banigoden@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ffc21f?style=for-the-badge&logo=gmail&logoColor=140f3d"></a>
 </p>
 
-I'm a **DevOps engineer in Germany**. By day I build AWS infrastructure, Kubernetes platforms and CI/CD pipelines. I also run my own online shop, **Bandud**. I have worked in IT since 2015: system administration, QA at Oracle, backend development and now cloud.
+I'm a **DevOps engineer in Germany**, growing into **Platform Engineering & SRE**. By day I build AWS infrastructure, Kubernetes platforms and CI/CD pipelines. I also run my own online shop, **Bandud**. I have worked in IT since 2015: system administration, QA at Oracle, backend development and now cloud.
 
-🟢 **Open to DevOps & Platform roles**
+🟢 **Open to DevOps, Platform & SRE roles**
 
 ## ⚔️ What I do
 
 | ☁️ Cloud & IaC | 📦 Containers & CI/CD | 🐧 Systems & QA |
 |:--|:--|:--|
 | AWS environments as code with Terraform: EC2, VPC, S3, RDS, IAM, Route 53 | Docker, Kubernetes and Helm; pipelines in Jenkins, GitHub Actions and GitLab CI | Linux administration, Python and Bash automation, monitoring with Prometheus and Grafana |
+
+## 🎯 2027 focus: Platform Engineering & SRE
+
+Where I'm taking my skills next:
+
+| Area | What I'm working towards | Tools & standards |
+|:--|:--|:--|
+| 🏗️ **Platform Engineering** | Internal platforms with self-service for developers, standard templates and less load on teams | Terraform modules, Helm charts, reusable pipelines |
+| 🔄 **GitOps** | Kubernetes deployments driven from Git | Argo CD, Flux, GitHub Actions, GitLab CI |
+| 💶 **FinOps** | Cloud costs under control: cost gates in CI/CD, rightsizing, autoscaling, spend reports | AWS, Azure |
+| 🛡️ **DevSecOps & compliance** | Image and IaC scanning, secrets management, German and EU security requirements | Trivy, Checkov, Vault, AWS Secrets Manager, ISO 27001, BSI IT-Grundschutz, BaFin |
+| 🔭 **Observability** | Traces, logs and metrics in one place, with SLIs and SLOs | OpenTelemetry, Prometheus, Grafana |
 
 ## 🛍️ My business: Bandud
 
