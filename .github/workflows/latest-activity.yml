@@ -1,0 +1,95 @@
+name: Latest activity
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-activity
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Update README block
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          import json, os, re, urllib.error, urllib.request
+
+          OWNER = os.environ["OWNER"]
+          START, END = "<!-- activity:start -->", "<!-- activity:end -->"
+
+          def api(path):
+              req = urllib.request.Request(
+                  f"https://api.github.com/{path}",
+                  headers={
+                      "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                      "Accept": "application/vnd.github+json",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  if e.code in (404, 409):  # nothing there / empty repository
+                      return []
+                  raise
+
+          def clean(text, limit=70):
+              text = (text.splitlines() or [""])[0].strip()
+              if len(text) > limit:
+                  text = text[: limit - 1].rstrip() + "…"
+              text = text.replace("&", "&amp;").replace("<", "&lt;").replace("@", "@\u200b")
+              return re.sub(r"([\\`*_\[\]|~])", r"\\\1", text)
+
+          repos = [
+              r for r in api(f"users/{OWNER}/repos?sort=pushed&per_page=30&type=owner")
+              if not r["fork"] and not r["archived"] and not r["private"]
+              and r["name"].lower() != OWNER.lower()
+          ]
+
+          commits, releases = [], []
+          for r in repos:
+              name, url = r["name"], r["html_url"]
+              for c in api(f"repos/{OWNER}/{name}/commits?per_page=5"):
+                  commits.append((c["commit"]["committer"]["date"], name, url,
+                                  clean(c["commit"]["message"]), c["html_url"]))
+              for x in api(f"repos/{OWNER}/{name}/releases?per_page=3"):
+                  if not x["draft"]:
+                      releases.append((x["published_at"], name, url,
+                                       clean(x["name"] or x["tag_name"]), x["html_url"]))
+
+          rows = [(d, "🏷️ Release", *rest) for d, *rest in sorted(releases, reverse=True)[:3]]
+          rows += [(d, "🔨 Commit", *rest) for d, *rest in sorted(commits, reverse=True)[:5]]
+          if not rows:
+              raise SystemExit("No activity found, README left as it is")
+
+          table = ["| Date | Type | Project | What changed |", "|:--|:--|:--|:--|"]
+          table += [f"| {d[:10]} | {kind} | [{n}]({u}) | [{t}]({link}) |" for d, kind, n, u, t, link in rows]
+
+          with open("README.md", encoding="utf-8") as f:
+              readme = f.read()
+          if readme.count(START) != 1 or readme.count(END) != 1:
+              raise SystemExit("Activity markers not found in README.md")
+          head, rest = readme.split(START)
+          tail = rest.split(END)[1]
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(head + START + "\n" + "\n".join(table) + "\n" + END + tail)
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update latest activity"
+          git push
