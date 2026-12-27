@@ -83,6 +83,13 @@ https://github.com/user-attachments/assets/e45ad4c3-bac4-4311-a34c-b8715f033ca6
 ## ⚡ Latest activity
 
 <!-- activity:start -->
+| Date | Type | Project | What changed |
+|:--|:--|:--|:--|
+| 2026-12-27 | 🔨 Commit | [denisbandurin.github.io](https://github.com/denisbandurin/denisbandurin.github.io) | [Add BANDUD branding to vehicles and SYFIT role to site and CVs](https://github.com/denisbandurin/denisbandurin.github.io/commit/0cdc437b1caee7021bdd0fa93d9be6c8eb1eb534) |
+| 2026-12-27 | 🔨 Commit | [denisbandurin.github.io](https://github.com/denisbandurin/denisbandurin.github.io) | [Fix dead portfolio link in both CVs](https://github.com/denisbandurin/denisbandurin.github.io/commit/beec66250dc224e7771e3f6c6fe9e2d9a576a8fc) |
+| 2026-12-27 | 🔨 Commit | [denisbandurin.github.io](https://github.com/denisbandurin/denisbandurin.github.io) | [Update experience dates in multiple languages](https://github.com/denisbandurin/denisbandurin.github.io/commit/4df4d8a8ce476f3384b75010eea00ca4ae296c1f) |
+| 2026-12-27 | 🔨 Commit | [denisbandurin.github.io](https://github.com/denisbandurin/denisbandurin.github.io) | [Update milestone date and footer content](https://github.com/denisbandurin/denisbandurin.github.io/commit/b4555ae3e7bb674bcec1be9ab3a900d9a5cd338b) |
+| 2026-12-27 | 🔨 Commit | [denisbandurin.github.io](https://github.com/denisbandurin/denisbandurin.github.io) | [Reposition site and CVs for Platform Engineering, SRE, GitOps, FinOps…](https://github.com/denisbandurin/denisbandurin.github.io/commit/23de9bee438c857df067a6bd60dc530aebec5c47) |
 <!-- activity:end -->
 
 ## 🗺️ Journey
