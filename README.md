@@ -77,7 +77,7 @@ https://github.com/user-attachments/assets/e45ad4c3-bac4-4311-a34c-b8715f033ca6
 |:--|:--|
 | **[Production-Ready EKS Clusters](https://github.com/denisbandurin/Production-Ready-EKS-Clusters)** | EKS clusters configured with Terraform and GitHub Actions |
 | **[Python Web + GitHub Actions](https://github.com/denisbandurin/Python_Web_GitHub_Actions)** | Python web app with a GitHub Actions pipeline |
-| **[Renting Application](https://github.com/denisbandurin/renting)** | Web service for renting out and finding equipment |
+| **[Notes Service](https://github.com/denisbandurin/service)** | Java service for creating, sorting and organising notes |
 | **[Personal website](https://github.com/denisbandurin/denisbandurin.github.io)** | Source of my portfolio site |
 
 ## ⚡ Latest activity
