@@ -11,8 +11,6 @@
 
 I'm a **DevOps engineer in Germany**, growing into **Platform Engineering & SRE**. By day I build AWS infrastructure, Kubernetes platforms and CI/CD pipelines. I also run my own online shop, **Bandud**. I have worked in IT since 2015: system administration, QA at Oracle, backend development and now cloud.
 
-🟢 **Open to DevOps, Platform & SRE roles**
-
 ## ⚔️ What I do
 
 | ☁️ Cloud & IaC | 📦 Containers & CI/CD | 🐧 Systems & QA |
@@ -87,7 +85,7 @@ https://github.com/user-attachments/assets/e45ad4c3-bac4-4311-a34c-b8715f033ca6
 | Period | Role | Company |
 |--------|------|---------|
 | 2025 – Present | **DevOps Engineer** | SYFIT GmbH, Germany |
-| 2023 – Present | **Freelance DevOps Engineer** | Self-employed, remote |
+| 2023 – 2025 | **Freelance DevOps Engineer** | Self-employed, remote |
 | Jul 2021 – Sep 2022 | **QA Engineer** | Oracle |
 | Jun 2017 – Jun 2021 | **System Administrator** | Kelly Services (on-site at JTI, Magna, Tikkurila, Heineken, Konecranes) |
 | Jun 2016 – Jun 2017 | **System Administrator** | Trade Company List |
