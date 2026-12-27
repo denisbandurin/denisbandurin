@@ -86,6 +86,7 @@ https://github.com/user-attachments/assets/e45ad4c3-bac4-4311-a34c-b8715f033ca6
 
 | Period | Role | Company |
 |--------|------|---------|
+| 2025 – Present | **DevOps Engineer** | SYFIT GmbH, Germany |
 | 2023 – Present | **Freelance DevOps Engineer** | Self-employed, remote |
 | Jul 2021 – Sep 2022 | **QA Engineer** | Oracle |
 | Jun 2017 – Jun 2021 | **System Administrator** | Kelly Services (on-site at JTI, Magna, Tikkurila, Heineken, Konecranes) |
